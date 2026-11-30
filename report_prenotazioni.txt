@@ -1,2 +1,4 @@
-Codice prenotazione : 0                    | Codice spettacolo : 0                    | Codice Cliente : 0                    Nome : 0                    Cognome : 0                    | Numero posti : 1                    | Importo totale 1.00                 | Data prenotazione : 12/12/2004          
-In tutto contiene un 1 prenotazioni con l'incasso totale 1.00      
+Codice prenotazione : 0          | Codice spettacolo : 0          Titolo : Avengers             | Codice Cliente : 1          Nome : Pietro          Cognome : Canullo         | Numero posti : 10    | Importo totale : 20.00      | Data prenotazione : 12/12/2004     
+Codice prenotazione : 1          | Codice spettacolo : 0          Titolo : Avengers             | Codice Cliente : 0          Nome : Renhao          Cognome : Chen            | Numero posti : 9     | Importo totale : 18.00      | Data prenotazione : 12/12/2004     
+Codice prenotazione : 2          | Codice spettacolo : 2          Titolo : For                  | Codice Cliente : 1          Nome : Pietro          Cognome : Canullo         | Numero posti : 4     | Importo totale : 4.00       | Data prenotazione : 12/12/2004     
+In tutto contiene 3 prenotazioni con l'incasso totale 42.00     

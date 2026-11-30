@@ -1,2 +1,3 @@
-Codice: 0          | Titolo: 0                    | Genere: 0                    | Data: 12/12/2004           | Posti                 0/1                    | Prezzo: 1.00                
-Codice: 1          | Titolo: 12                   | Genere: 12                   | Data: 12/12/2004           | Posti                 3/17                   | Prezzo: 2.00                
+Codice: 0          | Titolo: Avengers             | Genere: Film                 | Data: 12/12/2004           | Posti                 1/20                   | Prezzo: 2.00                
+Codice: 1          | Titolo: IT                   | Genere: Horor                | Data: 12/12/2004           | Posti                17/17                   | Prezzo: 2.00                
+Codice: 2          | Titolo: For                  | Genere: Comico               | Data: 12/12/2004           | Posti                 2/6                    | Prezzo: 1.00                

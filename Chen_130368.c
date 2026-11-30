@@ -1,5 +1,7 @@
 #include <stdio.h>
+#ifdef _WIN32
 #include <windows.h> //Inlcusione per stampa di è
+#endif
 #include <stdlib.h> //introduco perché almeno mi serve per allocazione dinamica
 #include <string.h> //introdotto per operazione sulle stringhe
 
@@ -173,13 +175,13 @@ void spettacolidisponibili(Spettacolo *Spettacoli, int num_spettacoli);
 // funzione che stampa una prenotazione;
 void stampaprenotazione(Prenotazione dati);
 // funzione che stampa tutte le prenotazioni nell'ordine di inserimento
-void visualizzaprenotazioni(NodoPrenotazione *Prenotazioni);
+void visualizzaprenotazioni(NodoPrenotazione *Prenotazioni, Spettacolo *Spettacoli, int num_spettacoli, Cliente *Clienti, int num_clienti);
 // funzione che stampa prenotazioni di un cliente
 void visualizzaprenotazionicliente(NodoPrenotazione *Prenotazioni);
 // funzione che stampa prenotazioni di uno spettacolo
 void visualizzaprenotazionispettacolo(NodoPrenotazione *Prenotazioni);
 // funzione che stampa lista d'attesa
-void visualizzalistaattesa(NodoAttesa *Attese);
+void visualizzalistaattesa(NodoAttesa *Attese, Spettacolo *Spettacoli, int num_spettacoli, Cliente *Clienti, int num_clienti);
 // funzione che stampa statistica generale
 void statistichegenerali(int num_spettacoli, Spettacolo *Spettacoli, int num_clienti, NodoPrenotazione *Prenotazioni, NodoAttesa *Attese);
 // funzione che stampa numero di spettacoli per genere
@@ -196,7 +198,7 @@ int caricadatabase(int *num_spettacoli, Spettacolo **Spettacoli, int *num_client
 // funzione che esporta catalogo in formato testo
 int esportacatalogo(int num_spettacoli, Spettacolo *Spettacoli);
 // funzione che esporta report prenotazione
-int esportaprenotazione(NodoPrenotazione *Prenotazioni, Cliente *Clienti, int num_clienti);
+int esportaprenotazione(NodoPrenotazione *Prenotazioni, Spettacolo *Spettacoli, int num_spettacoli, Cliente *Clienti, int num_clienti);
 
 // funzioni sul input da tastiera
 
@@ -204,6 +206,8 @@ int esportaprenotazione(NodoPrenotazione *Prenotazioni, Cliente *Clienti, int nu
 int scanf_sicuro(int *indirizzo);
 // fuznione che considera genere inserito e modifica contatore per genere o crea nuovo nodo
 Nodogenere *valutagenere(char genere[], Nodogenere *generi);
+// funzione che conta numero di nodi presenti nella lista di tipo NodoPrenotazione
+int contaprenotazioni(NodoPrenotazione *Prenotazioni);
 // funzione che conta numero di nodi presenti nella lista di tipo Nodoattesa
 int contattesa(NodoAttesa *Attese);
 // funzione che genera codice univoco per prenotazione
@@ -220,7 +224,9 @@ int liberazione(Spettacolo *Spettacoli, Cliente *Clienti, NodoPrenotazione *Pren
 
 int main()
 {
+#ifdef _WIN32
     SetConsoleOutputCP(CP_UTF8); // applicazione funzione per stampare correttamente è
+#endif
     avvio(); // richiama funzione di avvio per chiedere password in entrata
     menu();  // entra in menu di primo livello
     return 0;
@@ -1215,26 +1221,6 @@ NodoPrenotazione *registraprenotazione(Spettacolo *Spettacoli, Cliente *Clienti,
             scanf_sicuro(&flag);
             if (flag == 1)
             {
-                RichiestaAttesa datiattesa;
-                datiattesa.codice_cliente = dati.codice_cliente;
-                datiattesa.codice_spettacolo = dati.codice_spettacolo;
-                strcpy(datiattesa.data_richiesta, dati.data_prenotazione);
-                datiattesa.numero_posti = dati.numero_posti;
-                *Attese = inserimentocodaattesa(datiattesa, *Attese);
-                printf("dati salvati nella lista di attesa.\n");
-            }
-            else
-            {
-                flag = 0;
-            }
-        }
-        else
-        {
-            // gestire caso posti sufficiente
-            printf("Per confermare prenotazione inserisci 1, altrimenti 0 : ");
-            scanf_sicuro(&flag);
-            if (flag == 1)
-            {
                 // controlla se cliente è già in attesa dello stesso spettacolo
                 NodoAttesa *controllo = *Attese; // scorro la lista
                 int presenza = 0;                // inizializzare una variabile per segnare la presenza di ripetizione
@@ -1253,14 +1239,35 @@ NodoPrenotazione *registraprenotazione(Spettacolo *Spettacoli, Cliente *Clienti,
                 }
                 else
                 {
-                    dati.codice_prenotazione = generacodice(Prenotazioni);
-                    Spettacoli[indicesp].posti_disponibili = Spettacoli[indicesp].posti_disponibili - dati.numero_posti;
-                    Prenotazioni = inserimentocodaprenotazione(dati, Prenotazioni);
-                    printf("Prenotazione effettuato correttamente.\n");
-                    printf("Ecco gli dati della prenotazione : \n");
-                    printf("%-20s %-20s %-20s %-20s %-20s %-20s\n", "codice prenotazione", "codice spettacolo", "codice cliente", "numero posti", "importo totale", "data prenotazione");
-                    stampaprenotazione(dati); // stampa anche dati di prenotazione
+                    RichiestaAttesa datiattesa;
+                    datiattesa.codice_cliente = dati.codice_cliente;
+                    datiattesa.codice_spettacolo = dati.codice_spettacolo;
+                    strcpy(datiattesa.data_richiesta, dati.data_prenotazione);
+                    datiattesa.numero_posti = dati.numero_posti;
+                    *Attese = inserimentocodaattesa(datiattesa, *Attese);
+                    printf("dati salvati nella lista di attesa.\n");
                 }
+            }
+            else
+            {
+                flag = 0;
+            }
+        }
+        else
+        {
+            // gestire caso posti sufficiente
+            printf("Per confermare prenotazione inserisci 1, altrimenti 0 : ");
+            scanf_sicuro(&flag);
+            if (flag == 1)
+            {
+
+                dati.codice_prenotazione = generacodice(Prenotazioni);
+                Spettacoli[indicesp].posti_disponibili = Spettacoli[indicesp].posti_disponibili - dati.numero_posti;
+                Prenotazioni = inserimentocodaprenotazione(dati, Prenotazioni);
+                printf("Prenotazione effettuato correttamente.\n");
+                printf("Ecco gli dati della prenotazione : \n");
+                printf("%-20s %-20s %-20s %-20s %-20s %-20s\n", "codice prenotazione", "codice spettacolo", "codice cliente", "numero posti", "importo totale", "data prenotazione");
+                stampaprenotazione(dati); // stampa anche dati di prenotazione
             }
         }
     } while (flag != 1);
@@ -1538,7 +1545,7 @@ NodoPrenotazione *menuprenotazioni(Spettacolo *Spettacoli, Cliente *Clienti, Nod
             Prenotazioni = annullaprenotazione(Spettacoli, Clienti, Prenotazioni, Attese, num_spettacoli, num_clienti);
             break;
         case 3:
-            visualizzaprenotazioni(Prenotazioni);
+            visualizzaprenotazioni(Prenotazioni, Spettacoli, num_spettacoli, Clienti, num_clienti);
             break;
         case 4:
             visualizzaprenotazionicliente(Prenotazioni);
@@ -1547,7 +1554,7 @@ NodoPrenotazione *menuprenotazioni(Spettacolo *Spettacoli, Cliente *Clienti, Nod
             visualizzaprenotazionispettacolo(Prenotazioni);
             break;
         case 6:
-            visualizzalistaattesa(*Attese);
+            visualizzalistaattesa(*Attese, Spettacoli, num_spettacoli, Clienti, num_clienti);
             break;
         case 7:
             break;
@@ -1640,7 +1647,7 @@ void menufile(int *num_spettacoli, Spettacolo **Spettacoli, int *num_clienti, Cl
             break;
         case 4:
             // funzione che esporta report prenotazione
-            if (esportaprenotazione(*Prenotazioni, *Clienti, *num_clienti) == -1)
+            if (esportaprenotazione(*Prenotazioni, *Spettacoli, *num_spettacoli, *Clienti, *num_clienti) == -1)
             {
                 printf("Si è verificato un errore per esportazione prenotazioni\n");
             };
@@ -1694,22 +1701,29 @@ void stampaprenotazione(Prenotazione dati)
     return;
 }
 
-void visualizzaprenotazioni(NodoPrenotazione *Prenotazioni)
+void visualizzaprenotazioni(NodoPrenotazione *Prenotazioni, Spettacolo *Spettacoli, int num_spettacoli, Cliente *Clienti, int num_clienti)
 {
-    // inzializzare un puntatore per scorrimento
+    // inizializzare un puntatore per scorrimento
     NodoPrenotazione *p = Prenotazioni;
     if (p == NULL)
     { // gestire caso lista vuota
-        printf("Non ci sono prenotazione registrai.\n");
+        printf("Non ci sono prenotazioni registrate.\n");
         return;
     }
     // stampa tutte le prenotazioni presenti
-    printf("Tutte le prenotazione registrate sono :\n");
-    printf("%-20s %-20s %-20s %-20s %-20s %-20s\n", "codice prenotazione", "codice spettacolo", "codice cliente", "numero posti", "importo totale", "data prenotazione");
+    printf("Tutte le prenotazioni registrate sono :\n");
+    printf("%-20s %-25s %-20s %-20s %-15s %-15s %-20s\n", "codice prenotazione", "titolo spettacolo", "nome cliente", "cognome cliente", "numero posti", "importo totale", "data prenotazione");
+    int i; // dichiarare indice per cliente corrispondente
+    int j; // dichiarare indice per spettacolo corrispondente
     while (p != NULL)
     { // scorrimento
-        stampaprenotazione(p->dati);
-        p = p->next;
+        i = controllacodiceCl(p->dati.codice_cliente, Clienti, num_clienti);       // trovare indice di cliente corrispondente
+        j = controllacodiceSp(p->dati.codice_spettacolo, Spettacoli, num_spettacoli); // trovare indice di spettacolo corrispondente
+        if (i != -1 && j != -1)
+        { // controlla che entrambi esistono prima di stampare
+            printf("%-20d %-25s %-20s %-20s %-15d %-15.2f %-20s\n", p->dati.codice_prenotazione, Spettacoli[j].titolo, Clienti[i].nome, Clienti[i].cognome, p->dati.numero_posti, p->dati.importo_totale, p->dati.data_prenotazione);
+        }
+        p = p->next; // scorre
     }
     return;
 }
@@ -1786,20 +1800,28 @@ void visualizzaprenotazionispettacolo(NodoPrenotazione *Prenotazioni)
     return;
 }
 
-void visualizzalistaattesa(NodoAttesa *Attese)
+void visualizzalistaattesa(NodoAttesa *Attese, Spettacolo *Spettacoli, int num_spettacoli, Cliente *Clienti, int num_clienti)
 { // scorrimento
     NodoAttesa *p = Attese;
     if (p == NULL)
     { // caso lista vuota
         printf("Non ci sono attese presenti.\n");
         return;
-    } // stampa
-    printf("I dati di lista d'attesa è seguente : \n");
-    printf("%-20s %-20s %-20s %-20s\n", "codice spettacolo", "codice_cliente", "numero posti", "data richiesta");
+    }
+    // stampa intestazione
+    printf("I dati di lista d'attesa sono i seguenti : \n");
+    printf("%-25s %-20s %-20s %-20s %-20s\n", "titolo spettacolo", "nome cliente", "cognome cliente", "numero posti", "data richiesta");
+    int i; // dichiarare indice per cliente corrispondente
+    int j; // dichiarare indice per spettacolo corrispondente
     while (p != NULL)
-    {
-        printf("%-20d %-20d %-20d %-20s\n", p->dati.codice_spettacolo, p->dati.codice_cliente, p->dati.numero_posti, p->dati.data_richiesta);
-        p = p->next;
+    { // scorrimento
+        i = controllacodiceCl(p->dati.codice_cliente, Clienti, num_clienti);          // trovare indice di cliente corrispondente
+        j = controllacodiceSp(p->dati.codice_spettacolo, Spettacoli, num_spettacoli); // trovare indice di spettacolo corrispondente
+        if (i != -1 && j != -1)
+        { // controlla che entrambi esistono prima di stampare
+            printf("%-25s %-20s %-20s %-20d %-20s\n", Spettacoli[j].titolo, Clienti[i].nome, Clienti[i].cognome, p->dati.numero_posti, p->dati.data_richiesta);
+        }
+        p = p->next; // scorre
     }
     return;
 }
@@ -1808,7 +1830,7 @@ void visualizzalistaattesa(NodoAttesa *Attese)
 void statistichegenerali(int num_spettacoli, Spettacolo *Spettacoli, int num_clienti, NodoPrenotazione *Prenotazioni, NodoAttesa *Attese)
 {
     int posdisp = 0;                    // inizializzare un contatore per posti disponibili
-    int numprenotazioni = 0;            // inizializzare numero di prentazione richiamando funzione che conta prenotazioni
+    int num_prenotazioni = contaprenotazioni(Prenotazioni);            // inizializzare numero di prentazione richiamando funzione che conta prenotazioni
     int numattesa = contattesa(Attese); // inizializzazione numero di attese, anche in questo caso si richiama una funzione
     float incasso = 0;                  // inizializzare un variabile per incasso totale
     float percoccup = 0;                // inzializzare un variabile per percentuali di occupazioni
@@ -1834,14 +1856,13 @@ void statistichegenerali(int num_spettacoli, Spettacolo *Spettacoli, int num_cli
         // scorrere lista di prenotazione per sommare incasso di ogni prenotazione
         // incrementa anche numero di prenotazione come contatore
         incasso = incasso + p->dati.importo_totale;
-        numprenotazioni++;
         p = p->next;
     }
     // stampa i risultati
     printf("In cartellone contiene %d spettacoli\n", num_spettacoli);
     printf("In tutto rimane ancora %d posti disponibili\n", posdisp);
     printf("In cartellone contiene %d clienti registrati\n", num_clienti);
-    printf("In cartellone contiene %d prenotazione attiva\n", numprenotazioni);
+    printf("In cartellone contiene %d prenotazione attiva\n", num_prenotazioni);
     printf("In cartellone contiene %d richieste in attesa\n", numattesa);
     printf("Incasso totale è : %.2f \n", incasso);
     if (num_spettacoli == 0)
@@ -1959,7 +1980,7 @@ void stampatop(int num_spettacoli, Spettacolo *Spettacoli)
         for (int i = 0; i < limite; i++)
         { // stampa 5 volte o di meno
             // modo tabulato
-            printf("%-10d %-20s %-20s %20.2f\n", indici[i], Spettacoli[indici[i]].titolo, Spettacoli[indici[i]].genere, incassi[i]);
+            printf("%-10d %-20s %-20s %20.2f\n", i + 1, Spettacoli[indici[i]].titolo, Spettacoli[indici[i]].genere, incassi[i]);
         }
         // liberazione array dinamici
         free(incassi);
@@ -2035,56 +2056,57 @@ int salvadatabase(int num_spettacoli, Spettacolo *Spettacoli, int num_clienti, C
     {
         printf("Errore apertura file prenotazioni.dat\n");
         return -1;
-    } // controllo            // controllo apertura
-    NodoPrenotazione *p = Prenotazioni; // inzializzare puntatore per scorrimento
-    if (p == NULL)
-    { // caso lista vuota
-        fclose(fp);
-        printf("Lista vuota, file creato in modo vuoto\n");
     }
-    else
+    // Conta i nodi della lista prenotazioni
+    int num_prenotazioni = contaprenotazioni(Prenotazioni);
+    // Scrive prima il numero di elementi (anche se 0)
+    flag = fwrite(&num_prenotazioni, sizeof(int), 1, fp);
+    if (controllaoperazione(flag, 1, fp) != 1)
     {
-        while (p != NULL)
-        {
-            flag = fwrite(&(p->dati), sizeof(Prenotazione), 1, fp); // scrive solo dati del nodo, una per volta
-            if (controllaoperazione(flag, 1, fp) != 1)
-            {
-                printf("Errore scrittura file prenotazioni.dat\n");
-                return -1;
-            } // controllo
-            p = p->next; // scorrimento
-        }
-        printf("Dati nella lista di prenotazioni salvati correttamente nel file prenotazioni.dat\n"); // stampa risultato
-        fclose(fp);                                                                                   // in qualsiasi caso, chiude file
+        printf("Errore scrittura file prenotazioni.dat\n");
+        return -1;
     }
+    NodoPrenotazione *p = Prenotazioni;
+    while (p != NULL)
+    {
+        flag = fwrite(&(p->dati), sizeof(Prenotazione), 1, fp);
+        if (controllaoperazione(flag, 1, fp) != 1)
+        {
+            printf("Errore scrittura file prenotazioni.dat\n");
+            return -1;
+        }
+        p = p->next;
+    }
+    printf("Dati nella lista di prenotazioni salvati correttamente nel file prenotazioni.dat\n");
+    fclose(fp);
+
     // Analogo a Prenotazioni
     fp = fopen("attesa.dat", "wb");
     if (controllaapertura(fp) != 1)
     {
         printf("Errore apertura file attesa.dat\n");
         return -1;
-    } // controllo
+    }
+    int num_attese = contattesa(Attese); // riutilizzo della funzione già esistente
+    flag = fwrite(&num_attese, sizeof(int), 1, fp);
+    if (controllaoperazione(flag, 1, fp) != 1)
+    {
+        printf("Errore scrittura file attesa.dat\n");
+        return -1;
+    }
     NodoAttesa *q = Attese;
-    if (q == NULL)
+    while (q != NULL)
     {
-        fclose(fp);
-        printf("Lista vuota, file creato in modo vuoto\n");
-    }
-    else
-    {
-        while (q != NULL)
+        flag = fwrite(&(q->dati), sizeof(RichiestaAttesa), 1, fp);
+        if (controllaoperazione(flag, 1, fp) != 1)
         {
-            flag = fwrite(&(q->dati), sizeof(RichiestaAttesa), 1, fp);
-            if (controllaoperazione(flag, 1, fp) != 1)
-            {
-                printf("Errore scrittura file attesa.dat\n");
-                return -1;
-            };
-            q = q->next;
+            printf("Errore scrittura file attesa.dat\n");
+            return -1;
         }
-        printf("Dati nella lista di attesa salvati correttamente nel file attesa.dat\n");
-        fclose(fp);
+        q = q->next;
     }
+    printf("Dati nella lista di attesa salvati correttamente nel file attesa.dat\n");
+    fclose(fp);
     return 1;
 }
 
@@ -2190,42 +2212,68 @@ int caricadatabase(int *num_spettacoli, Spettacolo **Spettacoli, int *num_client
     fclose(fp); // chiusura file
     // stampa risultato
     printf("File clienti.dat caricato correttamente\n");
-    // Analoga a prima
+    // Caricamento Prenotazioni
     fp = fopen("prenotazioni.dat", "rb");
     if (controllaapertura(fp) != 1)
     {
         printf("Errore apertura file prenotazioni.dat\n");
         return -1;
-    } // controllo
-    Prenotazione tempprenotazione; // dichiarare una variabile per appoggiare temporaneramente dati letti dal file
+    }
+    int num_prenotazioni;
+    flag = fread(&num_prenotazioni, sizeof(int), 1, fp);
+    if (controllaoperazione(flag, 1, fp) != 1)
+    {
+        printf("Errore lettura file prenotazioni.dat\n");
+        return -1;
+    }
+    Prenotazione tempprenotazione;
     NodoPrenotazione *p = *Prenotazioni;
-    while (fread(&tempprenotazione, sizeof(Prenotazione), 1, fp) == 1) // finché si legge
-    {                                                                  // legge un dato di un nodo
+    for (int i = 0; i < num_prenotazioni; i++)
+    {
+        flag = fread(&tempprenotazione, sizeof(Prenotazione), 1, fp);
+        if (controllaoperazione(flag, 1, fp) != 1)
+        {
+            printf("Errore lettura file prenotazioni.dat\n");
+            return -1;
+        }
         NodoPrenotazione *nuovo_nodo = creaprenotazione(tempprenotazione);
         if (*Prenotazioni == NULL)
-        { // caso lista vuota
+        {
             *Prenotazioni = nuovo_nodo;
             p = nuovo_nodo;
         }
         else
-        { // aagiungere nuovo nodo in coda senza usare funzione di inserimento in coda, perché conosco sia primo che ultimo
+        {
             p->next = nuovo_nodo;
             p = nuovo_nodo;
-        } // inserire nella lista come nuovo nodo
+        }
     }
-    fclose(fp); // chiusura alla fine
+    fclose(fp);
     printf("File prenotazioni.dat caricato correttamente\n");
-    // Analogamente a prenotazioni
+    // Caricamento Attese
     fp = fopen("attesa.dat", "rb");
     if (controllaapertura(fp) != 1)
     {
         printf("Errore apertura file attesa.dat\n");
         return -1;
-    } // controllo
+    }
+    int num_attese;
+    flag = fread(&num_attese, sizeof(int), 1, fp);
+    if (controllaoperazione(flag, 1, fp) != 1)
+    {
+        printf("Errore lettura file attesa.dat\n");
+        return -1;
+    }
     RichiestaAttesa tempattesa;
     NodoAttesa *q = *Attese;
-    while (fread(&tempattesa, sizeof(RichiestaAttesa), 1, fp) == 1)
+    for (int i = 0; i < num_attese; i++)
     {
+        flag = fread(&tempattesa, sizeof(RichiestaAttesa), 1, fp);
+        if (controllaoperazione(flag, 1, fp) != 1)
+        {
+            printf("Errore lettura file attesa.dat\n");
+            return -1;
+        }
         NodoAttesa *nuova_attesa = creaattesa(tempattesa);
         if (*Attese == NULL)
         {
@@ -2261,7 +2309,7 @@ int esportacatalogo(int num_spettacoli, Spettacolo *Spettacoli)
     return 1;
 }
 
-int esportaprenotazione(NodoPrenotazione *Prenotazioni, Cliente *Clienti, int num_clienti)
+int esportaprenotazione(NodoPrenotazione *Prenotazioni, Spettacolo *Spettacoli, int num_spettacoli, Cliente *Clienti, int num_clienti)
 {
     // apertura file
     FILE *fp = fopen("report_prenotazioni.txt", "w");
@@ -2270,29 +2318,32 @@ int esportaprenotazione(NodoPrenotazione *Prenotazioni, Cliente *Clienti, int nu
         printf("Errore apertura file report_prenotazioni.txt\n");
         return -1;
     } // controllo
-    NodoPrenotazione *p = Prenotazioni; // Inizializzare variabile per scorrimento
+    NodoPrenotazione *p = Prenotazioni; // inizializzare variabile per scorrimento
     if (p == NULL)
-    {
+    { // caso lista vuota
         printf("Non ci sono prenotazioni presenti, file salvato come vuoto\n");
         fclose(fp);
         return 1;
     }
-    int cont = 0;      // Inizializzare contatore per numero di prenotazione
-    float incasso = 0; // Inizializzare incasso totale
-    int i;             // dichiarare indice per cliente corrispondente
+    int cont = contaprenotazioni(Prenotazioni); // conta numero di prenotazioni richiamando funzione
+    float incasso = 0;                          // inizializzare incasso totale
+    int i;                                      // dichiarare indice per cliente corrispondente
+    int j;                                      // dichiarare indice per spettacolo corrispondente
     while (p != NULL)
     {
-        cont++;                                                              // incremento contatore
-        incasso = incasso + p->dati.importo_totale;                          // aumentare incasso corrispondente
-        i = controllacodiceCl(p->dati.codice_cliente, Clienti, num_clienti); // trovare indice di cliente corrispondente
-        // stampa i dati sul file
-        fprintf(fp, "Codice prenotazione : %-20d | Codice spettacolo : %-20d | Codice Cliente : %-20d Nome : %-20s Cognome : %-20s | Numero posti : %-20d | Importo totale %-20.2f | Data prenotazione : %-20s\n", p->dati.codice_prenotazione, p->dati.codice_spettacolo, p->dati.codice_cliente, Clienti[i].nome, Clienti[i].cognome, p->dati.numero_posti, p->dati.importo_totale, p->dati.data_prenotazione);
+        incasso = incasso + p->dati.importo_totale;                                   // aumentare incasso corrispondente
+        i = controllacodiceCl(p->dati.codice_cliente, Clienti, num_clienti);          // trovare indice di cliente corrispondente
+        j = controllacodiceSp(p->dati.codice_spettacolo, Spettacoli, num_spettacoli); // trovare indice di spettacolo corrispondente
+        if (i != -1 && j != -1)
+        { // stampa i dati sul file
+            fprintf(fp, "Codice prenotazione : %-10d | Codice spettacolo : %-10d Titolo : %-20s | Codice Cliente : %-10d Nome : %-15s Cognome : %-15s | Numero posti : %-5d | Importo totale : %-10.2f | Data prenotazione : %-15s\n", p->dati.codice_prenotazione, p->dati.codice_spettacolo, Spettacoli[j].titolo, p->dati.codice_cliente, Clienti[i].nome, Clienti[i].cognome, p->dati.numero_posti, p->dati.importo_totale, p->dati.data_prenotazione);
+        }
         p = p->next; // scorre
     }
     // stampa dati finale
-    fprintf(fp, "In tutto contiene un %d prenotazioni con l'incasso totale %-10.2f\n", cont, incasso);
-    fclose(fp);                                                                          // chiusura file
-    printf("Dati delle prenotazione scritte correttamene in report_prenotazioni.txt\n"); // stampa risultato
+    fprintf(fp, "In tutto contiene %d prenotazioni con l'incasso totale %-10.2f\n", cont, incasso);
+    fclose(fp);                                                                            // chiusura file
+    printf("Dati delle prenotazioni scritte correttamente in report_prenotazioni.txt\n"); // stampa risultato
     return 1;
 }
 
@@ -2360,7 +2411,17 @@ int cercagenerespettacolo(Spettacolo *Spettacoli, int num_spettacoli)
 
 void spettacolidisponibili(Spettacolo *Spettacoli, int num_spettacoli)
 {
+    // controllo che sia effettivamente presenti spettacoli
+    if (num_spettacoli == 0)
+    {
+        printf("Non ci sono spettacoli presenti.\n");
+        return;
+    }
     int *indici = (int *)malloc(num_spettacoli * (sizeof(int))); // alloco dinamicamente un array di indici per spettacoli con posti disponibili
+    if(indici==NULL){
+        printf("Errore allocazione dinamica\n");
+        return;
+    }
     int ind = 0;                                                 // inzializzo un contatore per questi spettacoli
     for (int i = 0; i < num_spettacoli; i++)
     {
@@ -2437,6 +2498,19 @@ Nodogenere *valutagenere(char genere[], Nodogenere *generi)
         }
     }
     return generi;
+}
+
+// funzione che conta numero di nodi presenti nella lista di tipo NodoPrenotazione
+int contaprenotazioni(NodoPrenotazione *Prenotazioni)
+{
+    NodoPrenotazione *p = Prenotazioni;
+    int cont = 0;
+    while (p != NULL)
+    {
+        p = p->next;
+        cont++;
+    }
+    return cont;
 }
 
 // funzione che conta numero di nodi presenti nella lista di tipo Nodoattesa

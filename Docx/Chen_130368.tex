@@ -467,7 +467,7 @@ Come illustrato in Figura~\ref{fig:relazioni_funzioni_tikz}, l'organizzazione de
 \subsection{Descrizione dell'organizzazione del codice}
 Il sorgente \texttt{Chen\_130368.c} è strutturato nel modo seguente:
 \begin{listacomp}
-    \item \textbf{Inclusione delle librerie necessarie:} vengono incluse librerie standard come \texttt{<stdio.h>} per l'I/O di base, \texttt{<stdlib.h>} per l'allocazione dinamica e \texttt{<string.h>} per la gestione delle stringhe.
+    \item \textbf{Inclusione delle librerie necessarie:} vengono incluse librerie standard come \texttt{<stdio.h>} per l'I/O di base, \texttt{<stdlib.h>} per l'allocazione dinamica e \texttt{<string.h>} per la gestione delle stringhe, oltre all'inclusione condizionale di \texttt{<windows.h>} (tramite \texttt{\#ifdef \_WIN32}) per abilitare la codifica UTF-8 su console Windows senza compromettere la portabilità su Linux e macOS.
     \item \textbf{Definizione delle strutture:} dichiarazione di tutte le strutture richieste, inclusi i nodi delle liste concatenate.
     \item \textbf{Dichiarazione dei prototipi delle funzioni:} tutte le funzioni utilizzate vengono dichiarate anticipatamente, commentate e raggruppate per area funzionale.
     \item \textbf{\texttt{main()}:} parte minimalista che richiama prima \texttt{avvio()} per la verifica della password (default \texttt{123456}) e quindi \texttt{menu()}, terminando con \texttt{return 0}.
@@ -912,15 +912,15 @@ Per garantire la persistenza dei dati tra una sessione e l'altra in modo compatt
 \begin{listacomp}
     \item \textbf{\texttt{password.dat}:} memorizza un singolo intero (\texttt{int}) corrispondente alla password di accesso codificata tramite somma di un valore costante (\texttt{password + 123456} in scrittura e sottrazione in lettura). Se il file è assente al primo avvio, il sistema imposta automaticamente la password predefinita \texttt{123456}.
     \item \textbf{\texttt{spettacoli.dat} e \texttt{clienti.dat}:} adottano un formato composto da un'intestazione seguita da un blocco contiguo di record. All'inizio del file viene scritto un intero (\texttt{num\_spettacoli} o \texttt{num\_clienti}) che indica il numero esatto di elementi salvati, seguito dalla sequenza contigua delle strutture \texttt{Spettacolo} o \texttt{Cliente}. Se l'array è vuoto, il file viene creato vuoto (\texttt{0} byte).
-    \item \textbf{\texttt{prenotazioni.dat} e \texttt{attesa.dat}:} memorizzano una sequenza lineare di strutture \texttt{Prenotazione} e \texttt{RichiestaAttesa} scritte consecutivamente senza un contatore iniziale, poiché la loro dimensione viene determinata dinamicamente in fase di lettura fino al raggiungimento della fine del file (\texttt{EOF}).
+    \item \textbf{\texttt{prenotazioni.dat} e \texttt{attesa.dat}:} adottano lo stesso schema con intestazione degli array; all'inizio di ciascun file viene scritto un intero (\texttt{int}) calcolato tramite \texttt{contaprenotazioni()} e \texttt{contattesa()}, seguito dalla sequenza lineare delle strutture \texttt{Prenotazione} e \texttt{RichiestaAttesa}.
 \end{listacomp}
 
 \needspace{6\baselineskip}
 \subsection{Come vengono salvate e ricostruite le liste}
 Poiché i puntatori \texttt{next} contenuti nei nodi delle liste concatenate rappresentano indirizzi di memoria validi esclusivamente durante l'esecuzione corrente, essi non possono essere salvati su disco:
 \begin{listacomp}
-    \item \textbf{Salvataggio su file:} nella funzione \texttt{salvadatabase()}, il sistema scorre le liste \texttt{Prenotazioni} e \texttt{Attese} dalla testa fino a \texttt{NULL} e scrive su file binario esclusivamente la componente informativa di ciascun nodo (\texttt{\&(p->dati)} e \texttt{\&(q->dati)}).
-    \item \textbf{Ricostruzione in memoria:} in \texttt{caricadatabase()}, dopo aver deallocato eventuali liste preesistenti tramite \texttt{liberaprenotazioni()} e \texttt{liberaattesa()} per evitare \emph{memory leak}, un ciclo \texttt{while (fread(...) == 1)} legge un record alla volta in una struttura temporanea, alloca un nuovo nodo (\texttt{creaprenotazione()} o \texttt{creaattesa()}) e lo accoda mantenendo un puntatore all'ultimo elemento inserito. Questo accorgimento preserva l'ordine cronologico delle prenotazioni e l'ordine FIFO della lista d'attesa con complessità lineare.
+    \item \textbf{Salvataggio su file:} nella funzione \texttt{salvadatabase()}, il sistema scrive prima il numero di nodi (ottenuto tramite \texttt{contaprenotazioni()} e \texttt{contattesa()}), poi scorre le liste \texttt{Prenotazioni} e \texttt{Attese} dalla testa fino a \texttt{NULL} scrivendo su file binario esclusivamente la componente informativa di ciascun nodo (\texttt{\&(p->dati)} e \texttt{\&(q->dati)}).
+    \item \textbf{Ricostruzione in memoria:} in \texttt{caricadatabase()}, dopo aver deallocato eventuali liste preesistenti tramite \texttt{liberaprenotazioni()} e \texttt{liberaattesa()} per evitare \emph{memory leak}, il sistema legge prima il contatore intero iniziale e quindi esegue un ciclo \texttt{for} che legge un record alla volta in una struttura temporanea, alloca un nuovo nodo (\texttt{creaprenotazione()} o \texttt{creaattesa()}) e lo accoda mantenendo un puntatore all'ultimo elemento inserito. Questo accorgimento preserva l'ordine cronologico delle prenotazioni e l'ordine FIFO della lista d'attesa con complessità lineare.
     \item \textbf{Ricostruzione della lista dei generi:} la lista statistica \texttt{Nodogenere} non viene salvata su un file dedicato, ma viene rigenerata automaticamente al termine del caricamento scorrendo l'array \texttt{Spettacoli} appena letto e richiamando \texttt{valutagenere()} per ciascuno spettacolo.
 \end{listacomp}
 
@@ -929,7 +929,7 @@ Poiché i puntatori \texttt{next} contenuti nei nodi delle liste concatenate rap
 Oltre agli archivi binari ad uso interno, il sistema consente di esportare i dati in formato testuale (\texttt{.txt}) leggibile dall'utente tramite due funzioni dedicate:
 \begin{listacomp}
     \item \textbf{\texttt{catalogo.txt} (\texttt{esportacatalogo()}):} genera un elenco testuale in cui ogni riga corrisponde a uno spettacolo in cartellone, formattato in colonne a larghezza fissa separate dal carattere \texttt{|} (\texttt{Codice}, \texttt{Titolo}, \texttt{Genere}, \texttt{Data}, \texttt{Posti disponibili/totali} e \texttt{Prezzo}).
-    \item \textbf{\texttt{report\_prenotazioni.txt} (\texttt{esportaprenotazione()}):} produce un riepilogo dettagliato di tutte le prenotazioni attive. Per ciascun nodo della lista \texttt{Prenotazioni}, la funzione incrocia il campo \texttt{codice\_cliente} con l'array \texttt{Clienti} tramite \texttt{controllacodiceCl()} per includere anche nome e cognome dell'intestatario, aggiungendo in fondo al file una riga di riepilogo con il numero totale di prenotazioni e l'incasso complessivo.
+    \item \textbf{\texttt{report\_prenotazioni.txt} (\texttt{esportaprenotazione()}):} produce un riepilogo dettagliato di tutte le prenotazioni attive. Per ciascun nodo della lista \texttt{Prenotazioni}, la funzione incrocia \texttt{codice\_spettacolo} con l'array \texttt{Spettacoli} (tramite \texttt{controllacodiceSp()}) e \texttt{codice\_cliente} con l'array \texttt{Clienti} (tramite \texttt{controllacodiceCl()}) per includere titolo dello spettacolo, nome e cognome dell'intestatario, aggiungendo in fondo al file una riga di riepilogo con il numero totale di prenotazioni (calcolato con \texttt{contaprenotazioni()}) e l'incasso complessivo.
 \end{listacomp}
 
 \needspace{6\baselineskip}
@@ -1145,7 +1145,7 @@ if (flagra == 1)
 \subsection[registraprenotazione()]{\texttt{NodoPrenotazione *registraprenotazione(Spettacolo *Spettacoli, Cliente *Clienti, NodoPrenotazione *Prenotazioni, NodoAttesa **Attese, int num\_spettacoli, int num\_clienti)}}\label{sec:registraprenotazione}
 
 \noindent\textbf{Descrizione:}
-Gestisce l'intero flusso di registrazione di una nuova prenotazione. Verifica l'esistenza dello spettacolo e del cliente tramite i rispettivi codici, controlla che il numero di biglietti richiesti sia compreso tra \texttt{1} e \texttt{10}, valida la data e calcola automaticamente l'importo totale. Se i posti disponibili dello spettacolo non sono sufficienti, propone l'inserimento nella lista d'attesa (\texttt{Attese}); in caso contrario, verifica che il cliente non sia già in attesa per lo stesso spettacolo, genera un codice univoco incrementale tramite \texttt{generacodice()}, scala i posti disponibili nell'array \texttt{Spettacoli} e accoda il nuovo nodo in \texttt{Prenotazioni}.
+Gestisce l'intero flusso di registrazione di una nuova prenotazione. Verifica l'esistenza dello spettacolo e del cliente tramite i rispettivi codici, controlla che il numero di biglietti richiesti sia compreso tra \texttt{1} e \texttt{10}, valida la data e calcola automaticamente l'importo totale. Se i posti disponibili dello spettacolo non sono sufficienti, propone l'inserimento nella lista d'attesa (\texttt{Attese}), verificando che il cliente non abbia già una richiesta in attesa per lo stesso spettacolo; in caso contrario, genera un codice univoco incrementale tramite \texttt{generacodice()}, scala i posti disponibili nell'array \texttt{Spettacoli} e accoda il nuovo nodo in \texttt{Prenotazioni}.
 
 \noindent\textbf{Parametri:}
 \begin{listacomp}
@@ -1178,7 +1178,7 @@ if (Spettacoli[indicesp].posti_disponibili < dati.numero_posti)
         *Attese = inserimentocodaattesa(datiattesa, *Attese);
     }
 }
-else if (flag == 1 && presenza == 0)
+else if (flag == 1)
 {
     dati.codice_prenotazione = generacodice(Prenotazioni);
     Spettacoli[indicesp].posti_disponibili -= dati.numero_posti;
@@ -1330,10 +1330,13 @@ liberaattesa(*Attese);
 liberageneri(*generi);
 *generi = NULL;
 /* ... lettura array Spettacoli, ricostruzione generi e array Clienti ... */
+int num_prenotazioni;
+flag = fread(&num_prenotazioni, sizeof(int), 1, fp);
 Prenotazione tempprenotazione;
 NodoPrenotazione *p = *Prenotazioni;
-while (fread(&tempprenotazione, sizeof(Prenotazione), 1, fp) == 1)
+for (int i = 0; i < num_prenotazioni; i++)
 {
+    flag = fread(&tempprenotazione, sizeof(Prenotazione), 1, fp);
     NodoPrenotazione *nuovo_nodo = creaprenotazione(tempprenotazione);
     if (*Prenotazioni == NULL)
     {
@@ -1350,7 +1353,7 @@ while (fread(&tempprenotazione, sizeof(Prenotazione), 1, fp) == 1)
 
 \begin{listacomp}
     \item \textbf{Prevenzione dei \emph{memory leak}:} le liste concatenate già presenti in memoria vengono deallocate e azzerate solo dopo aver accertato che i file di archivio siano leggibili.
-    \item \textbf{Ricostruzione in tempo lineare:} mantenendo il puntatore di coda \texttt{p} durante il ciclo di \texttt{fread()}, ogni nuovo nodo viene agganciato direttamente in fondo senza dover ripercorrere la lista dall'inizio.
+    \item \textbf{Ricostruzione in tempo lineare:} mantenendo il puntatore di coda \texttt{p} durante il ciclo \texttt{for} di lettura, ogni nuovo nodo viene agganciato direttamente in fondo senza dover ripercorrere la lista dall'inizio.
 \end{listacomp}
 \end{samepage}
 
@@ -2080,8 +2083,8 @@ Prima di effettuare una prenotazione è necessario che lo spettacolo e il client
     \item \textbf{Quantità e data:} inserire il numero di posti desiderati (compreso tra \texttt{1} e \texttt{10}) e la data della prenotazione nel formato \texttt{gg/mm/aaaa}. Il programma calcola e visualizza automaticamente l'importo totale da pagare.
     \item \textbf{Esito in base alla disponibilità:}
     \begin{listacomp}
-        \item \emph{Posti disponibili sufficienti:} digitare \texttt{1} per confermare la prenotazione (purché il cliente non sia già in lista d'attesa per lo stesso spettacolo). Il sistema assegna un codice prenotazione univoco, scala i posti disponibili dello spettacolo e mostra il riepilogo dell'operazione.
-        \item \emph{Posti disponibili insufficienti:} il sistema avvisa che la capienza residua non soddisfa la richiesta e chiede se inserire il cliente nella lista d'attesa (\texttt{1} per accodare la richiesta in ordine cronologico, \texttt{0} per annullare).
+        \item \emph{Posti disponibili sufficienti:} digitare \texttt{1} per confermare la prenotazione. Il sistema assegna un codice prenotazione univoco, scala i posti disponibili dello spettacolo e mostra il riepilogo dell'operazione.
+        \item \emph{Posti disponibili insufficienti:} il sistema avvisa che la capienza residua non soddisfa la richiesta e chiede se inserire il cliente nella lista d'attesa (\texttt{1} per accodare la richiesta in ordine cronologico, purché il cliente non sia già in attesa per lo stesso spettacolo, \texttt{0} per annullare).
     \end{listacomp}
 \end{listacomp}
 

@@ -1,0 +1,1022 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.27)  30 NOV 2026 22:12
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**d:/Desktop/Primo_progetto/Primo-progetto-parziale/Docx/Chen_130368.tex
+(d:/Desktop/Primo_progetto/Primo-progetto-parziale/Docx/Chen_130368.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-16>
+(d:/texlive/2026/texmf-dist/tex/latex/base/book.cls
+Document Class: book 2026-06-04 v1.4n Standard LaTeX document class
+(d:/texlive/2026/texmf-dist/tex/latex/base/bk11.clo
+File: bk11.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@chapter=\count277
+\c@section=\count278
+\c@subsection=\count279
+\c@subsubsection=\count280
+\c@paragraph=\count281
+\c@subparagraph=\count282
+\c@figure=\count283
+\c@table=\count284
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (d:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2026/11/24 v6.3a Page Geometry
+ (d:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+) (d:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
+ (d:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2026/11/17 v1.0h TeX engine tests
+))
+\Gm@cnth=\count285
+\Gm@cntv=\count286
+\c@Gm@tempcnt=\count287
+\Gm@bindingoffset=\dimen151
+\Gm@wd@mp=\dimen152
+\Gm@odd@mp=\dimen153
+\Gm@even@mp=\dimen154
+\Gm@layoutwidth=\dimen155
+\Gm@layoutheight=\dimen156
+\Gm@layouthoffset=\dimen157
+\Gm@layoutvoffset=\dimen158
+\Gm@dimlist=\toks18
+) (d:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+) (d:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks19
+\inpenc@posthook=\toks20
+) (d:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count288
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2104.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2105.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2106.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2108.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2133.
+\U@D=\dimen159
+\l@unhyphenated=\language91
+ (d:/texlive/2026/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count289
+ (d:/texlive/2026/texmf-dist/tex/generic/babel/locale/it/babel-italian.tex)
+Package babel Info: Importing font and identification data for 'italian'
+(babel)             from babel-it.ini. Reported on input line 4485.
+ (d:/texlive/2026/texmf-dist/tex/generic/babel-italian/italian.ldf
+Language: italian 2026/01/13 v.1.5.02 Italian support for the babel system
+\it@lettering=\count290
+\it@doublequoteactive=\count291
+\it@ISOcompliance=\count292
+)) (d:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count293
+) (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2026-08-26 v2.18e AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2026/06/26 v2.01 AMS text
+ (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks21
+\ex@=\dimen160
+)) (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen161
+) (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count294
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count295
+\leftroot@=\count296
+LaTeX Info: Redefining \overline on input line 370.
+LaTeX Info: Redefining \colon on input line 381.
+\classnum@=\count297
+\DOTSCASE@=\count298
+LaTeX Info: Redefining \ldots on input line 467.
+LaTeX Info: Redefining \dots on input line 470.
+LaTeX Info: Redefining \cdots on input line 591.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 693.
+LaTeX Info: Redefining \Big on input line 694.
+LaTeX Info: Redefining \bigg on input line 695.
+LaTeX Info: Redefining \Bigg on input line 696.
+\big@size=\dimen162
+LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
+\macc@depth=\count299
+LaTeX Info: Redefining \bmod on input line 876.
+LaTeX Info: Redefining \pmod on input line 881.
+LaTeX Info: Redefining \smash on input line 911.
+LaTeX Info: Redefining \relbar on input line 941.
+LaTeX Info: Redefining \Relbar on input line 942.
+\c@MaxMatrixCols=\count300
+\dotsspace@=\muskip17
+\c@parentequation=\count301
+\dspbrk@lvl=\count302
+\tag@help=\toks22
+\row@=\count303
+\column@=\count304
+\maxfields@=\count305
+\andhelp@=\toks23
+\eqnshift@=\dimen163
+\alignsep@=\dimen164
+\tagshift@=\dimen165
+\tagwidth@=\dimen166
+\totwidth@=\dimen167
+\lineht@=\dimen168
+\@envbody=\toks24
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks25
+LaTeX Info: Redefining \[ on input line 2937.
+LaTeX Info: Redefining \] on input line 2938.
+) (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (d:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (d:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+ (d:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (d:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen169
+\Gin@req@width=\dimen170
+) (d:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen171
+\lightrulewidth=\dimen172
+\cmidrulewidth=\dimen173
+\belowrulesep=\dimen174
+\belowbottomsep=\dimen175
+\aboverulesep=\dimen176
+\abovetopsep=\dimen177
+\cmidrulesep=\dimen178
+\cmidrulekern=\dimen179
+\defaultaddspace=\dimen180
+\@cmidla=\count306
+\@cmidlb=\count307
+\@aboverulesep=\dimen181
+\@belowrulesep=\dimen182
+\@thisruleclass=\count308
+\@lastruleclass=\count309
+\@thisrulewidth=\dimen183
+) (d:/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2026-06-01 v2.12a `tabularx' package (DPC)
+ (d:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen184
+\ar@mcellbox=\box55
+\extrarowheight=\dimen185
+\NC@list=\toks26
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box56
+)
+\TX@col@width=\dimen186
+\TX@old@table=\dimen187
+\TX@old@col=\dimen188
+\TX@target=\dimen189
+\TX@delta=\dimen190
+\TX@cols=\count310
+\TX@ftn=\toks27
+) (d:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count311
+\float@exts=\toks28
+\float@box=\box57
+\@float@everytoks=\toks29
+\@floatcapt=\box58
+) (d:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty
+Package: placeins 2005/04/18  v 2.2
+) (d:/texlive/2026/texmf-dist/tex/latex/needspace/needspace.sty
+Package: needspace 2026/10/13 v1.3f reserve vertical space
+) (d:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (d:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (d:/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count312
+\lst@gtempboxa=\box59
+\lst@token=\toks30
+\lst@length=\count313
+\lst@currlwidth=\dimen191
+\lst@column=\count314
+\lst@pos=\count315
+\lst@lostspace=\dimen192
+\lst@width=\dimen193
+\lst@newlines=\count316
+\lst@lineno=\count317
+\lst@maxwidth=\dimen194
+ (d:/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+) (d:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count318
+\lst@skipnumbers=\count319
+\lst@framebox=\box60
+) (d:/texlive/2026/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+ (d:/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (d:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (d:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks31
+\pgfutil@tempdima=\dimen195
+\pgfutil@tempdimb=\dimen196
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box61
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (d:/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
+))
+Package: pgf 2026-08-01 v3.1.12 (3.1.12)
+ (d:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (d:/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks32
+\pgfkeys@temptoks=\toks33
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks34
+))
+\pgf@x=\dimen197
+\pgf@y=\dimen198
+\pgf@xa=\dimen199
+\pgf@ya=\dimen256
+\pgf@xb=\dimen257
+\pgf@yb=\dimen258
+\pgf@xc=\dimen259
+\pgf@yc=\dimen260
+\pgf@xd=\dimen261
+\pgf@yd=\dimen262
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count320
+\c@pgf@countb=\count321
+\c@pgf@countc=\count322
+\c@pgf@countd=\count323
+\t@pgf@toka=\toks35
+\t@pgf@tokb=\toks36
+\t@pgf@tokc=\toks37
+\pgf@sys@id@count=\count324
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
+)
+Driver file for pgf: pgfsys-pdftex.def
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
+))) (d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfsyssoftpath@smallbuffer@items=\count325
+\pgfsyssoftpath@bigbuffer@items=\count326
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen263
+\pgfmath@count=\count327
+\pgfmath@box=\box62
+\pgfmath@toks=\toks38
+\pgfmath@stack@operand=\toks39
+\pgfmath@stack@operation=\toks40
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count328
+)) (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@picminx=\dimen264
+\pgf@picmaxx=\dimen265
+\pgf@picminy=\dimen266
+\pgf@picmaxy=\dimen267
+\pgf@pathminx=\dimen268
+\pgf@pathmaxx=\dimen269
+\pgf@pathminy=\dimen270
+\pgf@pathmaxy=\dimen271
+\pgf@xx=\dimen272
+\pgf@xy=\dimen273
+\pgf@yx=\dimen274
+\pgf@yy=\dimen275
+\pgf@zx=\dimen276
+\pgf@zy=\dimen277
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@path@lastx=\dimen278
+\pgf@path@lasty=\dimen279
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@shorten@end@additional=\dimen280
+\pgf@shorten@start@additional=\dimen281
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfpic=\box63
+\pgf@hbox=\box64
+\pgf@layerbox@main=\box65
+\pgf@picture@serial@count=\count329
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgflinewidth=\dimen282
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@pt@x=\dimen283
+\pgf@pt@y=\dimen284
+\pgf@pt@temp=\dimen285
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfarrowsep=\dimen286
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@max=\dimen287
+\pgf@sys@shading@range@num=\count330
+\pgf@shadingcount=\count331
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfexternal@startupbox=\box66
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))) (d:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfnodeparttextbox=\box67
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
+\pgf@nodesepstart=\dimen288
+\pgf@nodesepend=\dimen289
+) (d:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
+)) (d:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (d:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty (d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)) (d:/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty (d:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)) (d:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
+\pgffor@iter=\dimen290
+\pgffor@skip=\dimen291
+\pgffor@stack=\toks41
+\pgffor@toks=\toks42
+)) (d:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2026-08-01 v3.1.12 (3.1.12)
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@plot@mark@count=\count332
+\pgfplotmarksize=\dimen292
+)
+\tikz@lastx=\dimen293
+\tikz@lasty=\dimen294
+\tikz@lastxsaved=\dimen295
+\tikz@lastysaved=\dimen296
+\tikz@lastmovetox=\dimen297
+\tikz@lastmovetoy=\dimen298
+\tikzleveldistance=\dimen299
+\tikzsiblingdistance=\dimen300
+\tikz@figbox=\box68
+\tikz@figbox@bg=\box69
+\tikz@tempbox=\box70
+\tikz@tempbox@bg=\box71
+\tikztreelevel=\count333
+\tikznumberofchildren=\count334
+\tikznumberofcurrentchild=\count335
+\tikz@fig@count=\count336
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfmatrixcurrentrow=\count337
+\pgfmatrixcurrentcolumn=\count338
+\pgf@matrix@numberofcolumns=\count339
+)
+\tikz@expandcount=\count340
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))) (d:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.meta.code.tex
+File: pgflibraryarrows.meta.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfarrowinset=\dimen301
+\pgfarrowlength=\dimen302
+\pgfarrowwidth=\dimen303
+\pgfarrowlinewidth=\dimen304
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2026-08-01 v3.1.12 (3.1.12)
+) (d:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2026-08-01 v3.1.12 (3.1.12)
+ (d:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)) (d:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2026-11-03 v7.01t Hypertext links for LaTeX
+ (d:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+) (d:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (d:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+ (d:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+) (d:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO)
+ (d:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)) (d:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (d:/texlive/2026/texmf-dist/tex/latex/nameref/nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
+ (d:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (d:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
+ (d:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
+))
+\c@section@level=\count341
+) (d:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+)
+\@linkdim=\dimen305
+\Hy@linkcounter=\count342
+\Hy@pagecounter=\count343
+ (d:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2026-11-03 v7.01t Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (d:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count344
+ (d:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2026-11-03 v7.01t Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 4070.
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count345
+ (d:/texlive/2026/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen306
+ (d:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (d:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count346
+\Field@Width=\dimen307
+\Fld@charsize=\dimen308
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring ON on input line 6109.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count347
+\c@Item=\count348
+\c@Hfootnote=\count349
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (d:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2026-11-03 v7.01t Hyperref driver for pdfTeX
+\Fld@listcount=\count350
+\c@bookmark@seq@number=\count351
+ (d:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+ (d:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+)
+\Hy@SectionHShift=\skip56
+) (d:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+) (d:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+) (d:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-11-16 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count352
+) (./Chen_130368.aux)
+\openout1 = `Chen_130368.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 69.
+LaTeX Font Info:    ... okay on input line 69.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=702.78308pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-33.0119pt
+* \headheight=12.0pt
+* \headsep=19.8738pt
+* \topskip=11.0pt
+* \footskip=27.46295pt
+* \marginparwidth=53.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+LaTeX Info: Redefining \it@ocap on input line 69.
+LaTeX Info: Redefining \it@ccap on input line 69.
+(d:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count353
+\scratchdimen=\dimen309
+\scratchbox=\box72
+\nofMPsegments=\count354
+\nofMParguments=\count355
+\everyMPshowfont=\toks43
+\MPscratchCnt=\count356
+\MPscratchDim=\dimen310
+\MPnumerator=\count357
+\makeMPintoPDFobject=\count358
+\everyMPtoPDFconversion=\toks44
+) (d:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (d:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+\c@lstlisting=\count359
+Package hyperref Info: Link coloring ON on input line 69.
+ (./Chen_130368.out) (./Chen_130368.out)
+\@outlinefile=\write4
+\openout4 = `Chen_130368.out'.
+
+Package babel Info: Main language set to 'italian'.
+
+
+LaTeX Font Warning: Font shape `T1/cmr/m/n' in size <28> not available
+(Font)              size <29.86> substituted on input line 79.
+
+
+LaTeX Font Warning: Font shape `T1/cmr/bx/n' in size <28> not available
+(Font)              size <29.86> substituted on input line 79.
+
+
+Overfull \hbox (68.05913pt too wide) in paragraph at lines 97--97
+[]\T1/cmr/bx/n/10.95 Indirizzo Gi-tHub: [][]\T1/cmtt/m/n/10.95 https://github.com/CHNA11/Primo-progetto-parziale[][] 
+ []
+
+<logo_unicam.png, id=321, 1204.5pt x 602.25pt>
+File: logo_unicam.png Graphic file (type png)
+<use logo_unicam.png>
+Package pdftex.def Info: logo_unicam.png  used on input line 103.
+(pdftex.def)             Requested size: 99.58464pt x 49.78915pt.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 110.
+(d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 110.
+ (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) [1
+
+
+{d:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{d:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <./logo_unicam.png>] (./Chen_130368.toc
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.42 ...4}riallocazioneSp()}{20}{subsection.4.1.4}
+                                                  % [1
+
+])
+\tf@toc=\write5
+\openout5 = `Chen_130368.toc'.
+
+ [2]
+Capitolo 1.
+[3
+
+
+]
+Capitolo 2.
+
+Overfull \hbox (35.08199pt too wide) in paragraph at lines 151--152
+\T1/cmr/m/n/10.95 ni-stra-re le en-ti-tà prin-ci-pa-li del si-ste-ma: gli \T1/cmr/bx/n/10.95 Spet-ta-co-li \T1/cmr/m/n/10.95 in car-tel-lo-ne (iden-ti-fi-ca-ti da \T1/cmtt/m/n/10.95 codice_spettacolo\T1/cmr/m/n/10.95 ),
+ []
+
+[4
+
+]
+Capitolo 3.
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 204.
+LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <10> not available
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 205.
+
+Overfull \hbox (13.35254pt too wide) in paragraph at lines 223--224
+[]\T1/cmr/bx/n/10 Posti di-spo-ni-bi-li: \T1/cmr/m/n/10 nu-me-ro di ti-po \T1/cmtt/m/n/10 int \T1/cmr/m/n/10 com-pre-so tra 0 e i po-sti to-ta-li, ini-zia-liz-za-to ugua-le a \T1/cmtt/m/n/10 posti_totali\T1/cmr/m/n/10 . 
+ []
+
+[5
+
+] [6] [7] [8]
+Overfull \hbox (8.42874pt too wide) in paragraph at lines 458--459
+[]\T1/cmr/bx/n/10 Strutture di col-le-ga-men-to (fa-scia in-fe-rio-re): \T1/cmr/m/n/10 le li-ste con-ca-te-na-te \T1/cmtt/m/n/10 Prenotazione \T1/cmr/m/n/10 e \T1/cmtt/m/n/10 RichiestaAttesa
+ []
+
+
+Overfull \hbox (48.21208pt too wide) in paragraph at lines 460--461
+[]\T1/cmr/bx/n/10 Flusso pre-no-ta-zio-ni e su-ben-tro (\T1/cmtt/m/n/10 registraprenotazione\T1/cmr/bx/n/10 , \T1/cmtt/m/n/10 annullaprenotazione \T1/cmr/bx/n/10 e \T1/cmtt/m/n/10 converteprenotazione\T1/cmr/bx/n/10 ):
+ []
+
+
+Overfull \hbox (23.78703pt too wide) in paragraph at lines 460--461
+\T1/cmr/m/n/10 ge-sti-sco-no l'in-te-ra-zio-ne tra gli ar-ray e le due li-ste con-ca-te-na-te; in par-ti-co-la-re, ag-gior-na-no \T1/cmtt/m/n/10 posti_disponibili
+ []
+
+[9]
+Overfull \hbox (3.9647pt too wide) in paragraph at lines 567--567
+ []\T1/cmtt/m/n/8 menuprenotazioni 
+ []
+
+[10]
+Overfull \hbox (38.302pt too wide) in paragraph at lines 643--644
+\T1/cmr/m/n/10 Fan-no ec-ce-zio-ne gli ar-ray di ap-pog-gio \T1/cmtt/m/n/10 incassi \T1/cmr/m/n/10 e \T1/cmtt/m/n/10 indici \T1/cmr/m/n/10 uti-liz-za-ti in \T1/cmtt/m/n/10 stampatop() \T1/cmr/m/n/10 e \T1/cmtt/m/n/10 spettacolidisponibili()\T1/cmr/m/n/10 ,
+ []
+
+[11]
+Overfull \hbox (8.194pt too wide) in paragraph at lines 658--659
+[]\T1/cmr/bx/n/10 Memoria \T1/cmr/bx/it/10 Heap\T1/cmr/bx/n/10 : \T1/cmr/m/n/10 ospi-ta tut-ti i bloc-chi al-lo-ca-ti di-na-mi-ca-men-te a \T1/cmr/m/it/10 run-ti-me \T1/cmr/m/n/10 tra-mi-te \T1/cmtt/m/n/10 malloc() \T1/cmr/m/n/10 e \T1/cmtt/m/n/10 realloc()\T1/cmr/m/n/10 ,
+ []
+
+[12]
+Overfull \hbox (4.09692pt too wide) in paragraph at lines 765--766
+[]\T1/cmr/m/n/10.95 Il Li-sta-to se-guen-te ri-por-ta l'im-ple-men-ta-zio-ne del-la fun-zio-ne \T1/cmtt/m/n/10.95 inserimentocodaprenotazione()
+ []
+
+[13]
+Overfull \hbox (16.0512pt too wide) in paragraph at lines 799--800
+\T1/cmr/m/n/10.95 La ri-mo-zio-ne di una pre-no-ta-zio-ne av-vie-ne ri-cer-can-do il no-do cor-ri-spon-den-te al \T1/cmtt/m/n/10.95 codice_prenotazione
+ []
+
+[14]
+Overfull \hbox (6.94855pt too wide) in paragraph at lines 914--915
+\T1/cmr/m/n/10 che in-di-ca il nu-me-ro esat-to di ele-men-ti sal-va-ti, se-gui-to dal-la se-quen-za con-ti-gua del-le strut-tu-re \T1/cmtt/m/n/10 Spettacolo
+ []
+
+[15]
+Overfull \hbox (5.18973pt too wide) in paragraph at lines 932--933
+\T1/cmr/m/n/10 pre-no-ta-zio-ni at-ti-ve. Per cia-scun no-do del-la li-sta \T1/cmtt/m/n/10 Prenotazioni\T1/cmr/m/n/10 , la fun-zio-ne in-cro-cia \T1/cmtt/m/n/10 codice_spettacolo
+ []
+
+
+Overfull \hbox (47.52892pt too wide) in paragraph at lines 939--940
+[]\T1/cmr/bx/n/10 Controllo pre-ven-ti-vo e pro-te-zio-ne dei da-ti: \T1/cmr/m/n/10 nel sot-to-me-nu \T1/cmtt/m/n/10 menufile()\T1/cmr/m/n/10 , pri-ma di av-via-re \T1/cmtt/m/n/10 caricadatabase()\T1/cmr/m/n/10 ,
+ []
+
+
+Overfull \hbox (50.43793pt too wide) in paragraph at lines 940--941
+\T1/cmr/m/n/10 sia-no suf-fi-cien-ti a con-te-ne-re i re-cord sal-va-ti, at-ti-van-do in ca-so con-tra-rio \T1/cmtt/m/n/10 riallocazioneSp() \T1/cmr/m/n/10 o \T1/cmtt/m/n/10 riallocazioneCl()\T1/cmr/m/n/10 . 
+ []
+
+
+Overfull \hbox (18.73317pt too wide) in paragraph at lines 941--942
+[]\T1/cmr/bx/n/10 Gestione si-cu-ra de-gli er-ro-ri di I/O: \T1/cmr/m/n/10 ogni aper-tu-ra di fi-le vie-ne ve-ri-fi-ca-ta tra-mi-te \T1/cmtt/m/n/10 controllaapertura()\T1/cmr/m/n/10 ,
+ []
+
+
+Overfull \hbox (8.55927pt too wide) in paragraph at lines 941--942
+\T1/cmr/m/n/10 men-tre l'e-si-to di ogni chia-ma-ta a \T1/cmtt/m/n/10 fread() \T1/cmr/m/n/10 e \T1/cmtt/m/n/10 fwrite() \T1/cmr/m/n/10 vie-ne con-trol-la-to tra-mi-te \T1/cmtt/m/n/10 controllaoperazione()\T1/cmr/m/n/10 .
+ []
+
+[16]
+Capitolo 4.
+LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <12> not available
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 953.
+[17
+
+]
+Overfull \hbox (13.08871pt too wide) in paragraph at lines 1040--1041
+[]\T1/cmr/bx/n/10 Chiusura si-cu-ra: \T1/cmr/m/n/10 l'u-sci-ta dal ci-clo \T1/cmtt/m/n/10 do-while \T1/cmr/m/n/10 ga-ran-ti-sce il pas-sag-gio ob-bli-ga-to at-tra-ver-so \T1/cmtt/m/n/10 liberazione()\T1/cmr/m/n/10 ,
+ []
+
+[18]
+Overfull \hbox (24.31378pt too wide) in paragraph at lines 1045--1045
+[]\T1/cmtt/m/n/12 int inserimentospettacolo(Spettacolo **Spettacoli, Nodogenere **generi,
+ []
+
+[19]
+Overfull \hbox (5.7933pt too wide) in paragraph at lines 1098--1098
+[]\T1/cmtt/m/n/12 int riallocazioneSp(Spettacolo **Spettacoli, int num_spettacoli, int
+ []
+
+[20]
+Overfull \hbox (18.14029pt too wide) in paragraph at lines 1145--1145
+[]\T1/cmtt/m/n/12 NodoPrenotazione *registraprenotazione(Spettacolo *Spettacoli, Cliente
+ []
+
+
+Overfull \hbox (92.2222pt too wide) in paragraph at lines 1145--1145
+\T1/cmtt/m/n/12 *Clienti, NodoPrenotazione *Prenotazioni, NodoAttesa **Attese, int num_spettacoli,
+ []
+
+[21]
+Overfull \hbox (36.66077pt too wide) in paragraph at lines 1196--1196
+[]\T1/cmtt/m/n/12 NodoPrenotazione *converteprenotazione(Spettacolo *Spettacoli, NodoAttesa
+ []
+
+
+Overfull \hbox (79.87521pt too wide) in paragraph at lines 1196--1196
+\T1/cmtt/m/n/12 **Attese, NodoPrenotazione *Prenotazioni, Prenotazione Nodo, int num_spettacoli) 
+ []
+
+
+Overfull \hbox (13.47705pt too wide) in paragraph at lines 1206--1207
+[]\T1/cmtt/m/n/10 Prenotazione Nodo\T1/cmr/m/n/10 : pas-sa-to \T1/cmr/bx/n/10 per va-lo-re \T1/cmr/m/n/10 (co-pia del-la strut-tu-ra); poi-ché il no-do ori-gi-na-le in \T1/cmtt/m/n/10 Prenotazioni
+ []
+
+[22] [23]
+Overfull \hbox (5.7933pt too wide) in paragraph at lines 1305--1305
+[]\T1/cmtt/m/n/12 int caricadatabase(int *num_spettacoli, Spettacolo **Spettacoli, int
+ []
+
+
+Overfull \hbox (55.18124pt too wide) in paragraph at lines 1305--1305
+\T1/cmtt/m/n/12 *num_clienti, Cliente **Clienti, NodoPrenotazione **Prenotazioni, NodoAttesa
+ []
+
+
+Overfull \hbox (22.82162pt too wide) in paragraph at lines 1307--1309
+\T1/cmr/bx/n/10.95 Descrizione: \T1/cmr/m/n/10.95 Ri-pri-sti-na l'in-te-ro sta-to del-l'ap-pli-ca-zio-ne leg-gen-do i quat-tro fi-le bi-na-ri \T1/cmtt/m/n/10.95 spettacoli.dat\T1/cmr/m/n/10.95 ,
+ []
+
+
+Overfull \hbox (26.97144pt too wide) in paragraph at lines 1313--1314
+\T1/cmr/m/n/10 cord sal-va-ti su fi-le su-pe-ri-no la ca-pa-ci-tà at-tua-le, la fun-zio-ne in-vo-ca \T1/cmtt/m/n/10 riallocazioneSp() \T1/cmr/m/n/10 e \T1/cmtt/m/n/10 riallocazioneCl()\T1/cmr/m/n/10 ,
+ []
+
+
+Overfull \hbox (0.22797pt too wide) in paragraph at lines 1314--1315
+[]\T1/cmtt/m/n/10 NodoPrenotazione **Prenotazioni, NodoAttesa **Attese, Nodogenere **generi\T1/cmr/m/n/10 : \T1/cmr/bx/n/10 dop-pi pun-
+ []
+
+[24] [25]
+Capitolo 5.
+
+Overfull \hbox (0.56955pt too wide) in paragraph at lines 1370--1371
+[]\T1/cmr/bx/n/10 Output at-te-so: \T1/cmr/m/n/10 mes-sag-gi di con-fer-ma del-l'ag-gior-na-men-to del-la pas-sword (\T1/cmtt/m/n/10 "Nuova password salvato
+ []
+
+
+Overfull \hbox (10.89203pt too wide) in paragraph at lines 1370--1371
+\T1/cmtt/m/n/10 con successo"\T1/cmr/m/n/10 ) e del-l'ac-ces-so al si-ste-ma (\T1/cmtt/m/n/10 "Avvio con successo, benvenuto al sistema di manager
+ []
+
+<Test01.png, id=947, 539.01375pt x 197.98969pt>
+File: Test01.png Graphic file (type png)
+<use Test01.png>
+Package pdftex.def Info: Test01.png  used on input line 1395.
+(pdftex.def)             Requested size: 373.3035pt x 137.12358pt.
+[26
+
+] [27 <./Test01.png>]
+<Test02.png, id=1010, 228.3732pt x 176.3388pt>
+File: Test02.png Graphic file (type png)
+<use Test02.png>
+Package pdftex.def Info: Test02.png  used on input line 1461.
+(pdftex.def)             Requested size: 373.3035pt x 288.28265pt.
+
+Overfull \hbox (27.70181pt too wide) in paragraph at lines 1472--1473
+[]\T1/cmr/bx/n/10 Output at-te-so: \T1/cmr/m/n/10 mes-sag-gio di con-fer-ma del sal-va-tag-gio (\T1/cmtt/m/n/10 "dati dello cliente salvato correttamente"\T1/cmr/m/n/10 ). 
+ []
+
+[28 <./Test02.png>]
+<Test03.png, id=1032, 335.3328pt x 45.2892pt>
+File: Test03.png Graphic file (type png)
+<use Test03.png>
+Package pdftex.def Info: Test03.png  used on input line 1489.
+(pdftex.def)             Requested size: 373.3035pt x 50.42017pt.
+ [29 <./Test03.png>]
+<Test05_1.png, id=1072, 121.6545pt x 129.3633pt>
+File: Test05_1.png Graphic file (type png)
+<use Test05_1.png>
+Package pdftex.def Info: Test05_1.png  used on input line 1561.
+(pdftex.def)             Requested size: 218.51521pt x 232.3859pt.
+<Test05_2.png, id=1073, 200.1879pt x 68.1747pt>
+File: Test05_2.png Graphic file (type png)
+<use Test05_2.png>
+Package pdftex.def Info: Test05_2.png  used on input line 1565.
+(pdftex.def)             Requested size: 218.51521pt x 74.42126pt.
+ [30 <./Test05_1.png> <./Test05_2.png>]
+<Test11.png, id=1105, 342.5598pt x 130.3269pt>
+File: Test11.png Graphic file (type png)
+<use Test11.png>
+Package pdftex.def Info: Test11.png  used on input line 1610.
+(pdftex.def)             Requested size: 373.3035pt x 142.0336pt.
+ [31 <./Test11.png>]
+<Test12.png, id=1136, 319.4334pt x 64.0794pt>
+File: Test12.png Graphic file (type png)
+<use Test12.png>
+Package pdftex.def Info: Test12.png  used on input line 1643.
+(pdftex.def)             Requested size: 373.3035pt x 74.89143pt.
+<Test13.png, id=1137, 193.9245pt x 52.998pt>
+File: Test13.png Graphic file (type png)
+<use Test13.png>
+Package pdftex.def Info: Test13.png  used on input line 1674.
+(pdftex.def)             Requested size: 373.3035pt x 102.02994pt.
+ [32 <./Test12.png>]
+<Test14.png, id=1168, 291.9708pt x 73.4745pt>
+File: Test14.png Graphic file (type png)
+<use Test14.png>
+Package pdftex.def Info: Test14.png  used on input line 1710.
+(pdftex.def)             Requested size: 373.3035pt x 93.94162pt.
+ [33 <./Test13.png> <./Test14.png>]
+<Test15.png, id=1193, 237.7683pt x 62.634pt>
+File: Test15.png Graphic file (type png)
+<use Test15.png>
+Package pdftex.def Info: Test15.png  used on input line 1742.
+(pdftex.def)             Requested size: 373.3035pt x 98.34418pt.
+
+Overfull \hbox (38.35893pt too wide) in paragraph at lines 1752--1753
+[]\T1/cmr/bx/n/10 Funzionalità te-sta-ta: \T1/cmr/m/n/10 an-nul-la-men-to pre-no-ta-zio-ne in co-da e pro-mo-zio-ne au-to-ma-ti-ca (\T1/cmtt/m/n/10 annullaprenotazione()
+ []
+
+[34 <./Test15.png>]
+<Test16.png, id=1223, 199.947pt x 62.8749pt>
+File: Test16.png Graphic file (type png)
+<use Test16.png>
+Package pdftex.def Info: Test16.png  used on input line 1774.
+(pdftex.def)             Requested size: 373.3035pt x 117.39314pt.
+<Test06.png, id=1224, 198.0198pt x 59.7432pt>
+File: Test06.png Graphic file (type png)
+<use Test06.png>
+Package pdftex.def Info: Test06.png  used on input line 1808.
+(pdftex.def)             Requested size: 373.3035pt x 112.63715pt.
+ [35 <./Test16.png> <./Test06.png>]
+<Test07_1.png, id=1249, 303.7749pt x 23.8491pt>
+File: Test07_1.png Graphic file (type png)
+<use Test07_1.png>
+Package pdftex.def Info: Test07_1.png  used on input line 1835.
+(pdftex.def)             Requested size: 218.51521pt x 17.15567pt.
+<Test07_2.png, id=1250, 304.4976pt x 37.0986pt>
+File: Test07_2.png Graphic file (type png)
+<use Test07_2.png>
+Package pdftex.def Info: Test07_2.png  used on input line 1839.
+(pdftex.def)             Requested size: 218.51521pt x 26.62378pt.
+
+Overfull \hbox (4.94904pt too wide) in paragraph at lines 1854--1855
+[]\T1/cmr/bx/n/10 Motivo: \T1/cmr/m/n/10 er-ra-to po-si-zio-na-men-to del-le pa-ren-te-si nel-la con-di-zio-ne \T1/cmtt/m/n/10 if (controllospazio(*num_clienti,
+ []
+
+<Test08.png, id=1251, 178.0251pt x 62.8749pt>
+File: Test08.png Graphic file (type png)
+<use Test08.png>
+Package pdftex.def Info: Test08.png  used on input line 1863.
+(pdftex.def)             Requested size: 373.3035pt x 131.86078pt.
+[36 <./Test07_1.png> <./Test07_2.png> <./Test08.png>]
+Overfull \hbox (26.22162pt too wide) in paragraph at lines 1877--1878
+\T1/cmr/m/n/10 pia-ta dal-la se-zio-ne de-gli spet-ta-co-li, non era-no sta-ti ag-gior-na-ti né la di-men-sio-ne del re-cord (\T1/cmtt/m/n/10 sizeof(Cliente)\T1/cmr/m/n/10 ),
+ []
+
+<Test09.png, id=1268, 133.2177pt x 52.7571pt>
+File: Test09.png Graphic file (type png)
+<use Test09.png>
+Package pdftex.def Info: Test09.png  used on input line 1886.
+(pdftex.def)             Requested size: 373.3035pt x 147.86937pt.
+<Test10.png, id=1269, 118.2819pt x 59.2614pt>
+File: Test10.png Graphic file (type png)
+<use Test10.png>
+Package pdftex.def Info: Test10.png  used on input line 1918.
+(pdftex.def)             Requested size: 373.3035pt x 187.0315pt.
+[37 <./Test09.png>] [38 <./Test10.png>]
+<Test17.png, id=1326, 282.8166pt x 27.9444pt>
+File: Test17.png Graphic file (type png)
+<use Test17.png>
+Package pdftex.def Info: Test17.png  used on input line 1972.
+(pdftex.def)             Requested size: 373.3035pt x 36.8854pt.
+<Test18.png, id=1327, 243.5499pt x 58.0569pt>
+File: Test18.png Graphic file (type png)
+<use Test18.png>
+Package pdftex.def Info: Test18.png  used on input line 1998.
+(pdftex.def)             Requested size: 373.3035pt x 88.99329pt.
+ [39 <./Test17.png> <./Test18.png>]
+<Test19.png, id=1347, 147.4308pt x 42.1575pt>
+File: Test19.png Graphic file (type png)
+<use Test19.png>
+Package pdftex.def Info: Test19.png  used on input line 2027.
+(pdftex.def)             Requested size: 373.3035pt x 106.76231pt.
+ [40 <./Test19.png>]
+Capitolo 6.
+[41
+
+] [42] [43] [44]
+Capitolo 7.
+[45
+
+] [46] (./Chen_130368.aux)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-16>
+ ***********
+
+
+LaTeX Font Warning: Size substitutions with differences
+(Font)              up to 1.86pt have occurred.
+
+Package rerunfilecheck Info: File `Chen_130368.out' has not changed.
+(rerunfilecheck)             Checksum: BA2E3868B3B8AE19B4A67163A92B3FF7;12817.
+ ) 
+Here is how much of TeX's memory you used:
+ 27494 strings out of 466911
+ 496925 string characters out of 5406093
+ 1317580 words of memory out of 5000000
+ 55843 multiletter control sequences out of 15000+600000
+ 660046 words of font info for 108 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 92i,9n,94p,1349b,2129s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbi1000.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx0800.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx0900.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2986.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfit1000.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0600.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfsl1095.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti0800.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt0800.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt0900.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1095.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb>
+Output written on Chen_130368.pdf (47 pages, 1248403 bytes).
+PDF statistics:
+ 1675 PDF objects out of 1728 (max. 8388607)
+ 1507 compressed objects within 16 object streams
+ 741 named destinations out of 1000 (max. 500000)
+ 742 words of extra memory for PDF output out of 10000 (max. 10000000)
+
